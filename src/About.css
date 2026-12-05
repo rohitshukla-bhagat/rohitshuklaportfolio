@@ -1,0 +1,41 @@
+.heroSection { border-bottom:1px solid var(--outline-variant); background-image:linear-gradient(to right,rgba(144,143,158,.06) 1px,transparent 1px),linear-gradient(to bottom,rgba(144,143,158,.06) 1px,transparent 1px); background-size:48px 48px; }
+.heroGrid { min-height:540px; display:grid; grid-template-columns:7fr 5fr; align-items:center; gap:32px; padding-block:72px; }
+.heroCopy { display:flex; flex-direction:column; align-items:flex-start; gap:16px; }
+.statusPill { display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border:1px solid var(--outline-variant); border-radius:999px; background:var(--surface-low); color:var(--muted); font-family:"Geist Mono",monospace; font-size:12px; }
+.statusPill span { width:8px; height:8px; border-radius:50%; background:var(--primary-container); }
+.heroCopy h1 { margin:0; font-family:"Space Grotesk",sans-serif; font-size:56px; line-height:1.1; letter-spacing:-1.5px; }
+.heroRole { margin:0; color:var(--primary); font-family:"Space Grotesk",sans-serif; font-size:24px; line-height:1.35; font-weight:600; }
+.heroText { max-width:680px; margin:0; color:var(--muted); font-size:17px; line-height:1.65; }
+.heroActions { display:flex; flex-wrap:wrap; align-items:center; gap:16px; padding-top:4px; }
+.socialButtons { display:flex; gap:8px; }
+.socialButtons a { height:42px; display:inline-flex; align-items:center; gap:8px; padding:0 14px; border:1px solid var(--outline-variant); border-radius:8px; background:var(--surface-low); color:var(--muted); font-size:14px; }
+.socialButtons a:hover { background:var(--surface); color:var(--text); }
+.portraitFrame { padding:12px 12px 10px; border:1px solid var(--outline-variant); border-radius:12px; background:var(--surface-low); }
+.portraitInner { overflow:hidden; aspect-ratio:4/5; border:1px solid var(--outline-variant); border-radius:8px; background:var(--surface-lowest); }
+.portraitInner img { width:100%; height:100%; object-fit:cover; object-position:center top; }
+.portraitMeta { display:flex; justify-content:space-between; gap:8px; padding:10px 4px 0; color:var(--muted); font-family:"Geist Mono",monospace; font-size:11px; }
+.portraitMeta span:last-child { color:var(--outline); text-align:right; }
+.overviewSection { padding:72px 0; border-bottom:1px solid var(--outline-variant); background:var(--surface-lowest); }
+.overviewGrid { display:grid; grid-template-columns:4fr 8fr; gap:32px; align-items:start; }
+.compactHeading h2 { font-size:34px; }
+.overviewCards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.overviewCards article { min-height:210px; display:flex; flex-direction:column; gap:8px; padding:20px; border:1px solid var(--outline-variant); border-radius:12px; background:var(--surface-low); }
+.overviewIcon { color:var(--primary); font-size:24px; line-height:1; }
+.overviewCards h3 { margin:8px 0 0; font-size:16px; }
+.overviewCards p { margin:0; color:var(--muted); font-size:13px; line-height:1.55; }
+@media (max-width:900px) {
+  .heroGrid { grid-template-columns:1fr 1fr; padding-block:48px; }
+  .heroCopy h1 { font-size:44px; }
+  .heroRole { font-size:20px; }
+  .overviewGrid { grid-template-columns:1fr; }
+}
+@media (max-width:700px) {
+  .heroGrid { grid-template-columns:1fr; min-height:auto; padding-block:48px; }
+  .heroCopy h1 { font-size:36px; }
+  .heroRole { font-size:18px; }
+  .heroText { font-size:15px; }
+  .portraitFrame { max-width:480px; width:100%; margin-inline:auto; }
+  .overviewSection { padding:48px 0; }
+  .overviewCards { grid-template-columns:1fr; }
+  .overviewCards article { min-height:0; }
+}

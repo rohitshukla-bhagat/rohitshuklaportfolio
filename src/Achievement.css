@@ -1,0 +1,19 @@
+.achievementsSection { padding:32px 0 72px; background:var(--surface-lowest); border-bottom:1px solid var(--outline-variant); }
+.achievementsInner { display:flex; flex-direction:column; gap:32px; }
+.credentialCard { display:grid; grid-template-columns:5fr 7fr; align-items:center; overflow:hidden; border:1px solid var(--outline-variant); border-radius:16px; background:var(--surface-low); }
+.credentialImage { position:relative; min-height:260px; overflow:hidden; display:flex; align-items:center; justify-content:center; border-right:1px solid var(--outline-variant); background:var(--surface-lowest); }
+.credentialImage img { width:100%; height:100%; max-height:360px; object-fit:contain; }
+.certificateArrow { position:absolute; z-index:2; top:50%; transform:translateY(-50%); width:40px; height:40px; border:1px solid var(--outline-variant); border-radius:50%; background:var(--surface); color:var(--text); }
+.certificateArrow.left { left:12px; }
+.certificateArrow.right { right:12px; }
+.credentialCopy { display:flex; flex-direction:column; gap:12px; padding:32px; }
+.credentialCopy > span { color:var(--primary); font-family:"Geist Mono",monospace; font-size:12px; }
+.credentialCopy h3 { margin:0; font-family:"Space Grotesk",sans-serif; font-size:24px; }
+.credentialCopy p { margin:0; color:var(--muted); line-height:1.65; }
+.credentialCopy small { color:var(--outline); font-family:"Geist Mono",monospace; }
+.credentialCounter { color:var(--outline); font-family:"Geist Mono",monospace; font-size:11px; }
+.credentialMeta { display:flex; flex-direction:column; gap:3px; padding-top:8px; border-top:1px solid var(--outline-variant); }
+.credentialMeta small { color:var(--outline); text-transform:uppercase; letter-spacing:.3px; }
+.credentialMeta strong { color:var(--text); font-family:"Geist Mono",monospace; font-size:12px; }
+@media (max-width:900px) { .credentialCard { grid-template-columns:1fr; } .credentialImage { border-right:0; border-bottom:1px solid var(--outline-variant); } }
+@media (max-width:700px) { .achievementsSection { padding:48px 0 64px; } .credentialCopy { padding:20px; } }

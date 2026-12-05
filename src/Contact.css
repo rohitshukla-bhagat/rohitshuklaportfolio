@@ -1,0 +1,27 @@
+.contactSection { padding:72px 0 96px; }
+.contactGrid { display:grid; grid-template-columns:5fr 7fr; gap:32px; align-items:start; }
+.contactCopy { display:flex; flex-direction:column; gap:24px; }
+.contactCopy .sectionHeading h2 { max-width:500px; }
+.contactIntro { margin:0; color:var(--muted); line-height:1.65; }
+.contactLinks { display:flex; flex-direction:column; gap:8px; }
+.emailCard { display:flex; align-items:center; gap:12px; padding:14px; border:1px solid var(--outline-variant); border-radius:12px; background:var(--surface-low); }
+.emailCard > span { color:var(--primary); }
+.emailCard div { display:flex; flex-direction:column; }
+.emailCard small { color:var(--outline); }
+.emailCard strong { font-size:15px; }
+.contactLinks > div { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.contactLinks > div a { display:flex; justify-content:space-between; padding:14px; border:1px solid var(--outline-variant); border-radius:12px; background:var(--surface-low); font-weight:600; }
+.contactLinks > div a span { color:var(--primary); }
+.contactForm { display:flex; flex-direction:column; gap:16px; padding:32px; border:1px solid var(--outline-variant); border-radius:16px; background:var(--surface-low); }
+.contactForm label { display:flex; flex-direction:column; gap:8px; color:var(--muted); font-size:12px; }
+.formRow { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.contactForm input, .contactForm textarea { width:100%; border:1px solid var(--outline-variant); border-radius:8px; outline:none; background:var(--surface-lowest); color:var(--text); padding:10px 14px; font-size:15px; resize:none; }
+.contactForm input { height:44px; }
+.contactForm textarea { min-height:120px; }
+.contactForm input:focus, .contactForm textarea:focus { border-color:var(--primary); box-shadow:0 0 0 1px var(--primary); }
+.contactForm input::placeholder, .contactForm textarea::placeholder { color:#777a82; }
+.formAction { display:flex; align-items:center; justify-content:flex-end; padding-top:4px; }
+.formAction button { height:42px; display:inline-flex; align-items:center; gap:8px; border:1px solid var(--primary-container); border-radius:8px; background:var(--primary-container); color:#fff; padding:0 20px; font-weight:600; }
+.formAction button:hover { background:var(--primary); border-color:var(--primary); color:#121f8b; }
+@media (max-width:900px) { .contactGrid { grid-template-columns:1fr; } }
+@media (max-width:700px) { .contactSection { padding:48px 0 64px; } .contactForm { padding:20px; } .formRow { grid-template-columns:1fr; } }

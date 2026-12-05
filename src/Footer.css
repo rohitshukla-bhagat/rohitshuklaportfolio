@@ -1,0 +1,13 @@
+.siteFooter { border-top:1px solid var(--outline-variant); background:var(--surface-lowest); }
+.footerInner { min-height:112px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.footerBrand { display:flex; align-items:center; gap:12px; }
+.footerBrand p { margin:0; color:var(--muted); font-size:13px; }
+.footerInner nav { display:flex; flex-wrap:wrap; justify-content:center; gap:24px; }
+.footerInner nav a { color:var(--muted); font-size:12px; }
+.footerInner nav a:hover { color:var(--text); }
+.footerSocials { display:flex; gap:8px; }
+.footerSocials a { width:36px; height:36px; display:grid; place-items:center; border-radius:8px; color:var(--muted); }
+.footerSocials a:hover { background:var(--surface); color:var(--text); }
+@media (max-width:800px) {
+  .footerInner { min-height:150px; padding-block:24px; flex-direction:column; }
+}
