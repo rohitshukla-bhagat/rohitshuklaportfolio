@@ -6,8 +6,8 @@ import Projects from "./Data/projects";
 export default function ProjectPage() {
   const featuredProjects = [
     Projects.find((project) => project.name === "CosmiqAI"),
+    Projects.find((project) => project.name === "Poshaak – E-Commerce"),
     Projects.find((project) => project.name === "SSCTUP"),
-    Projects.find((project) => project.name === "GigFlow Platform"),
   ].filter(Boolean);
   const remainingProjects = Projects.filter((project) => !featuredProjects.includes(project));
 
